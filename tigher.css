@@ -1,0 +1,126 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff;
+}
+
+/* Header bar styling */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(156, 115, 0);
+  color: rgb(242, 255, 156);
+  height: 2cm;
+  padding: 0 2cm;
+  box-shadow: 2px 2px 5px gray;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+}
+
+/* Logo */
+.logo {
+  font-size: 35px;
+  margin: 0;
+}
+
+/* Navigation links */
+.nav-links a {
+  color: rgb(225, 255, 116);
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: rgb(123, 0, 255);
+}
+
+/* Search bar */
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 4cm;
+}
+
+.search-box input {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.search-box button {
+  background-color: rgb(251, 255, 120);
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-weight: bold;
+  color: rgb(0, 84, 29);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background-color: rgb(157, 13, 246);
+}
+
+    footer {
+      background-color: #ffffff;
+      color: #000;
+      text-align: center;
+      border-top: 2px solid #ddd;
+      height: 1.5cm; /* fixed height */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 90%;
+      max-width: 1000px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 15px;
+    }
+
+    .footer-links a {
+      color: #000;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 14px;
+      transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: #0078ff;
+    }
+
+    .social-icons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .social-icons a img {
+      width: 20px;
+      height: 20px;
+      transition: transform 0.3s ease;
+    }
+
+    .social-icons a img:hover {
+      transform: scale(1.2);
+    }
+
+    .copyright {
+      font-size: 12px;
+      color: #000000;
+    }

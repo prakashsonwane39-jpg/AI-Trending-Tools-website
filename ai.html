@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI TRENDING TOOLS</title>
+    <link rel="stylesheet" href="ai.css">
+</head>
+<body>
+    <header class="header">
+        <h2>AI TRENDING TOOLS</h2>
+    </header>
+
+    <!-- Full-screen first page with 3 videos -->
+    <main class="video-container">
+        <div class="video-card">
+            <a href="phone.html">
+                <video class="phone" src="video1.mp4" muted autoplay loop></video>
+                <div class="video-text">
+                    <h2>GENERATIVE AI TOOLS</h2>
+                    <p>Opportunities don't happen, you create them</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="video-card">
+            <a href="tigher.html">
+                <video src="video2.mp4" muted autoplay loop></video>
+                <div class="video-text">
+                    <h2>PRODUCTIVITY AI TOOLS</h2>
+                    <p>Tomorrow begins with our choices today.</p>
+                </div>
+            </a>
+        </div>
+
+        <div class="video-card">
+            <a href="robot.html">
+                <video src="video3.mp4" muted autoplay loop></video>
+                <div class="video-text">
+                    <h2>DEVELOPER AI TOOLS</h2>
+                    <p>Choose a path, create your own future.</p>
+                </div>
+            </a>
+        </div>
+    </main>
+
+    <!-- Section below first page -->
+    <section id="purpose">
+        <h1 style="font-family:  cursive;;">Why we Use AI Trending Tools ?</h1>
+        <p class="info">AI Trending Tools are designed to help individuals and organizations stay updated with the latest innovations in Artificial Intelligence. They make it easier to:</p>
+        <ul style="font-family:  cursive; margin-right: 400px;">
+            <li>✔️ Discover new AI technologies and applications</li>
+            <li>✔️ Track the popularity of AI frameworks and tools</li>
+            <li>✔️ Analyze how AI is transforming industries</li>
+            <li>✔️ Save time by finding the most relevant AI solutions</li>
+            <li>✔️ Support research, learning, and project development</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>© 2025 AI Trending Tools Project | Developed by Prakash</p>
+        <p>Pune Maharashtra 411019</p>
+        <p>
+            <a href="#">About</a> |
+            <a href="#">Contact</a> |
+            <a href="#">Privacy Policy</a>
+        </p>
+    </footer>
+
+    <script>
+        const videos = document.querySelectorAll("video");
+        videos.forEach(video => {
+            video.addEventListener("mouseenter", () => {
+                videos.forEach(v => {
+                    if (v !== video) {
+                        v.pause();
+                        v.currentTime = 0;
+                    }
+                });
+                video.play();
+                video.currentTime = 0;
+            });
+
+            video.addEventListener("mouseleave", () => {
+                video.pause();
+                video.currentTime = 0;
+            });
+        });
+    </script>
+</body>
+</html>
